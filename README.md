@@ -1,81 +1,92 @@
-## Hi there 👋
 
 
-**khlaf-laith/khlaf-laith** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+\<h3 align="center">Informatics Engineer | Full-Stack Web Developer\</h3>
 
+\<p align="center">   \<a href="[https://github.com/khlaf-laith](https://github.com/khlaf-laith)">     \<img src="[https://komarev.com/ghpvc/?username=khlaf-laith&style=for-the-badge&color=243B55](https://komarev.com/ghpvc/?username=khlaf-laith\&style=for-the-badge\&color=243B55)" />   \</a>   \<a href="[https://linkedin.com/in/laith-khlaf](https://linkedin.com/in/laith-khlaf)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" />   \</a>   \<a href="mailto\:laith.khlaf1998\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a> \</p>
 
-\<h1 align="center">Hi 👋, I'm Laith Khlaf\</h1>
-\<h3 align="center">Informatics Engineer | Full-Stack Web Developer | IT Specialist\</h3>
+---
+
+## 👨‍💻 About Me
+
+I'm Laith Khlaf, an Informatics Engineering graduate and Full-Stack Web Developer based in Damascus, Syria.
+
+- 💻 Specialized in **Laravel, PHP, React.js & JavaScript**.
+- 🚀 Building scalable web applications and practical software solutions.
+- 🏢 IT Specialist & Web Developer at Don Bosco Center.
+- ⚡ Developed a management system serving 150 students.
+- 📊 Automated reports, reducing preparation time from 1–2 days to just 2 minutes.
+- 🌱 Always learning and improving my development skills.
+
+---
+
+## 🛠️ Tech Stack
 
 \<p align="center">
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=khlaf-laith&label=Profile%20Views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=khlaf-laith\&label=Profile%20Views\&color=0e75b6\&style=flat)" alt="Profile Views" />
+&#x20; \<img src="[https://skillicons.dev/icons?i=php,laravel,react,ts,js,html,css,mysql,python,cpp,c,git,github,vscode](https://skillicons.dev/icons?i=php,laravel,react,ts,js,html,css,mysql,python,cpp,c,git,github,vscode)" />
 \</p>
 
-\<img align="right" alt="Coding" width="350" src="[https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif](https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif)" />
+---
 
-- 🎓 Informatics Engineering Graduate (2025).
-- 💻 Full-Stack Developer specializing in **Laravel & React.js**.
-- 🔭 Currently working as an **IT Specialist & Web Developer**.
-- 🚀 Developed a Study Zone Management System serving **150 students**.
-- ⚡ Automated reporting, reducing preparation time from 1–2 days to approximately 2 minutes.
-- 🌱 Passionate about building practical web applications and solving real-world problems.
-- 📍 Based in Damascus, Syria.
-- 📫 Reach me at [**laith.khlaf1998@gmail.com**](mailto\:laith.khlaf1998@gmail.com).
+## 🚀 Featured Projects
 
-\<br clear="right"/>
+\<table>
+\<tr>
+\<td width="50%">
+\<h3 align="center">Bee Connect\</h3>
+\<p align="center">Job Search & Networking Platform\</p>
+\<p align="center">A platform connecting job seekers with organizations and collaborative projects.\</p>
+\<p align="center">
+\<a href="[https://github.com/khlaf-laith/BeeConnect](https://github.com/khlaf-laith/BeeConnect)">View Repository →\</a>
+\</p>
+\</td>
+\<td width="50%">
+\<h3 align="center">Neuro Note\</h3>
+\<p align="center">Brain-Computer Interface App\</p>
+\<p align="center">An interactive application translating brain signals into digital piano notes.\</p>
+\<p align="center">
+\<a href="[https://github.com/khlaf-laith/NeuroNote-Typescript](https://github.com/khlaf-laith/NeuroNote-Typescript)">View Repository →\</a>
+\</p>
+\</td>
+\</tr>
+\<tr>
+\<td colspan="2" align="center">
+\<h3>Car Logix\</h3>
+\<p>Car Warehouse Management System built with C.\</p>
+\<a href="[https://github.com/khlaf-laith/CarLogix-C](https://github.com/khlaf-laith/CarLogix-C)">View Repository →\</a>
+\</td>
+\</tr>
+\</table>
 
 ---
 
-\<h3 align="left">🚀 Featured Projects\</h3>
-
-**1. Bee Connect – Job Search & Networking Platform**
-
-A web application connecting job seekers with hiring organizations and supporting collaborative project creation.
-
-**Technologies:** TypeScript, JavaScript, HTML5, CSS3, SQL.
-
-🔗 [View Project](https://github.com/khlaf-laith/BeeConnect)
-
-**2. Neuro Note – Brain-Computer Interface App**
-
-An interactive platform that translates brain signals captured through an Edge headpiece into digital piano notes in real time.
-
-**Technologies:** TypeScript, React.js, JavaScript, HTML5, CSS3, Edge Device API.
-
-🔗 [View Project](https://github.com/khlaf-laith/NeuroNote-Typescript)
-
-**3. Car Logix – Car Warehouse Management System**
-
-A desktop management application for tracking car specifications, managing parts inventory, and performing advanced searches.
-
-**Technologies:** C.
-
-🔗 [View Project](https://github.com/khlaf-laith/CarLogix-C)
-
----
-
-\<h3 align="left">🛠️ Languages and Tools\</h3>
-
-\<p align="left">   \<a href="[https://www.php.net/](https://www.php.net/)" target="\_blank">\<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg)" width="40" height="40" alt="PHP"/>\</a>   \<a href="[https://laravel.com/](https://laravel.com/)" target="\_blank">\<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/laravel/laravel-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/laravel/laravel-original.svg)" width="40" height="40" alt="Laravel"/>\</a>   \<a href="[https://react.dev/](https://react.dev/)" target="\_blank">\<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg)" width="40" height="40" alt="React"/>\</a>   \<a href="[https://www.typescriptlang.org/](https://www.typescriptlang.org/)" target="\_blank">\<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg)" width="40" height="40" alt="TypeScript"/>\</a>   \<a href="[https://developer.mozilla.org/en-US/docs/Web/JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript)" target="\_blank">\<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg)" width="40" height="40" alt="JavaScript"/>\</a>   \<a href="[https://www.w3.org/html/](https://www.w3.org/html/)" target="\_blank">\<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg)" width="40" height="40" alt="HTML5"/>\</a>   \<a href="[https://www.w3.org/Style/CSS/](https://www.w3.org/Style/CSS/)" target="\_blank">\<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg)" width="40" height="40" alt="CSS3"/>\</a>   \<a href="[https://www.mysql.com/](https://www.mysql.com/)" target="\_blank">\<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg)" width="40" height="40" alt="MySQL"/>\</a>   \<a href="[https://www.python.org/](https://www.python.org/)" target="\_blank">\<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg)" width="40" height="40" alt="Python"/>\</a>   \<a href="[https://isocpp.org/](https://isocpp.org/)" target="\_blank">\<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg)" width="40" height="40" alt="C++"/>\</a>   \<a href="[https://en.cppreference.com/w/c](https://en.cppreference.com/w/c)" target="\_blank">\<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg)" width="40" height="40" alt="C"/>\</a>   \<a href="[https://git-scm.com/](https://git-scm.com/)" target="\_blank">\<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg)" width="40" height="40" alt="Git"/>\</a>   \<a href="[https://github.com/](https://github.com/)" target="\_blank">\<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg)" width="40" height="40" alt="GitHub"/>\</a>   \<a href="[https://www.microsoft.com/en-us/microsoft-365/excel](https://www.microsoft.com/en-us/microsoft-365/excel)" target="\_blank">\<img src="[https://img.icons8.com/color/48/microsoft-excel-2019--v1.png](https://img.icons8.com/color/48/microsoft-excel-2019--v1.png)" width="40" height="40" alt="Excel"/>\</a>   \<a href="[https://www.microsoft.com/en-us/power-platform/products/power-bi](https://www.microsoft.com/en-us/power-platform/products/power-bi)" target="\_blank">\<img src="[https://img.icons8.com/color/48/power-bi.png](https://img.icons8.com/color/48/power-bi.png)" width="40" height="40" alt="Power BI"/>\</a> \</p>
-
----
-
-\<h3 align="left">🤝 Connect with Me\</h3>
-
-\<p align="left">   \<a href="[https://linkedin.com/in/laith-khlaf](https://linkedin.com/in/laith-khlaf)" target="\_blank">     \<img src="[https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg](https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg)" height="30" width="40" alt="LinkedIn"/>   \</a>   \<a href="mailto\:laith.khlaf1998\@gmail.com">     \<img src="[https://img.icons8.com/color/48/gmail-new.png](https://img.icons8.com/color/48/gmail-new.png)" height="30" width="40" alt="Email"/>   \</a>   \<a href="[https://github.com/khlaf-laith](https://github.com/khlaf-laith)" target="\_blank">     \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg)" height="30" width="40" alt="GitHub"/>   \</a> \</p>
-
----
-
-\<h3 align="left">📊 GitHub Statistics\</h3>
-
-\<p>   \<img align="left" src="[https://github-readme-stats.vercel.app/api/top-langs?username=khlaf-laith&show_icons=true&locale=en&layout=compact&theme=tokyonight](https://github-readme-stats.vercel.app/api/top-langs?username=khlaf-laith\&show_icons=true\&locale=en\&layout=compact\&theme=tokyonight)" alt="Top Languages"/> \</p>
-
-\<p>   \<img align="center" src="[https://github-readme-stats.vercel.app/api?username=khlaf-laith&show_icons=true&locale=en&theme=tokyonight](https://github-readme-stats.vercel.app/api?username=khlaf-laith\&show_icons=true\&locale=en\&theme=tokyonight)" alt="GitHub Stats"/> \</p>
-
-\<p>   \<img align="center" src="[https://github-readme-streak-stats.herokuapp.com/?user=khlaf-laith&theme=tokyonight](https://github-readme-streak-stats.herokuapp.com/?user=khlaf-laith\&theme=tokyonight)" alt="GitHub Streak"/> \</p>
-
----
+## 📊 GitHub Analytics
 
 \<p align="center">
-&#x20; \<i>"Building solutions, learning continuously, and turning ideas into reality."\</i>
+&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=khlaf-laith&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=khlaf-laith\&show_icons=true\&theme=tokyonight\&hide_border=true)" />
+&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=khlaf-laith&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=khlaf-laith\&layout=compact\&theme=tokyonight\&hide_border=true)" />
 \</p>
+
+\<p align="center">
+&#x20; \<img width="70%" src="[https://streak-stats.demolab.com?user=khlaf-laith&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=khlaf-laith\&theme=tokyonight\&hide_border=true)" />
+\</p>
+
+---
+
+## 🤝 Let's Connect
+
+\<p align="center">
+&#x20; \<a href="[https://linkedin.com/in/laith-khlaf](https://linkedin.com/in/laith-khlaf)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Laith%20Khlaf-0A66C2?style=flat-square&logo=linkedin](https://img.shields.io/badge/LinkedIn-Laith%20Khlaf-0A66C2?style=flat-square\&logo=linkedin)" />
+&#x20; \</a>
+&#x20; \<a href="mailto\:laith.khlaf1998\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Gmail-Contact%20Me-EA4335?style=flat-square&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-Contact%20Me-EA4335?style=flat-square\&logo=gmail\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/khlaf-laith](https://github.com/khlaf-laith)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github](https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square\&logo=github)" />
+&#x20; \</a>
+\</p>
+
+\<p align="center">
+&#x20; \<i>Turning ideas into functional software, one commit at a time.\</i>
+\</p>
+
